@@ -5,7 +5,7 @@
 
 ***
 
-[DEPRECIATED 12/16/2026] Neural Piano has been depreciated in favor of [PianoEAR](https://github.com/asigalov61/pianoear)
+## [DEPRECIATED 12/16/2026] Neural Piano has been depreciated in favor of [PianoEAR](https://github.com/asigalov61/pianoear)
 
 ***
 
